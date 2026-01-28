@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>跨世代牧養指南｜入口</title>
+  <style>
+    :root{ --bg:#0b1220; --card:#111b33; --text:#eaf0ff; --muted:#aab6d6; --border: rgba(255,255,255,.12); --link:#8fb1ff; --btn:#2b62ff; }
+    body{ margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background: radial-gradient(1200px 800px at 20% 10%, #16224a, var(--bg)); color:var(--text); }
+    .wrap{ width:min(900px, 92vw); margin:0 auto; padding: 28px 0 50px; }
+    h1{ margin:0 0 8px 0; font-size: 20px; }
+    p{ margin:0 0 18px 0; color:var(--muted); }
+    .grid{ display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:14px; }
+    @media (max-width: 700px){ .grid{ grid-template-columns: 1fr; } }
+    .card{ background: rgba(17,27,51,.75); border:1px solid var(--border); border-radius: 16px; padding: 16px; box-shadow: 0 10px 35px rgba(0,0,0,.35); }
+    .title{ font-weight: 800; margin:0 0 6px 0; }
+    .desc{ color:var(--muted); font-size: 13px; margin:0 0 14px 0; }
+    a.btn{ display:inline-block; background: var(--btn); color:white; text-decoration:none; padding: 10px 12px; border-radius: 12px; font-weight: 750; }
+    .small{ margin-top: 16px; font-size: 12px; color: var(--muted); }
+    code{ background: rgba(0,0,0,.25); padding: 1px 6px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>跨世代牧養指南｜入口</h1>
+    <p>選擇版本：左邊選單、右邊顯示內容（適合長文閱讀）。</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="title">學員版</div>
+        <div class="desc">一對一練習為主（已移除破冰／小組討論段落）。</div>
+        <a class="btn" href="https://v2ryan.github.io/pastoral-guide-student/" target="_blank" rel="noreferrer">打開學員版</a>
+      </div>
+      <div class="card">
+        <div class="title">導師版</div>
+        <div class="desc">教學資源整理（已移除破冰／小組討論段落）。</div>
+        <a class="btn" href="https://v2ryan.github.io/pastoral-guide-teacher/" target="_blank" rel="noreferrer">打開導師版</a>
+      </div>
+    </div>
+
+    <div class="small">如需再精準刪改（例如只刪「小組」但保留「分享」），告訴我關鍵字/章節標題，我再調整。</div>
+  </div>
+</body>
+</html>
